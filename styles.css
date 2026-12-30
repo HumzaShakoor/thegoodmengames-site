@@ -197,7 +197,7 @@ a.chip:hover { background: var(--white); color: var(--black); }
 .chip--soon { border: 2px dashed var(--line); color: var(--grey); }
 
 /* Screenshot strip + lightbox */
-.shots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-top: 8px; }
+.shots { grid-column: 1 / -1; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; margin-top: 8px; }
 .shot { position: relative; display: block; border: 2px solid var(--line); overflow: hidden; aspect-ratio: 16 / 9; background: var(--ink); }
 .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
 .shot:hover, .shot:focus-visible { border-color: var(--c); }
@@ -253,7 +253,7 @@ a.chip:hover { background: var(--white); color: var(--black); }
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .game, .press { grid-template-columns: 1fr; }
-  .shots { grid-template-columns: repeat(3, 1fr); }
+  .shots { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
   .shot--video { grid-column: 1 / -1; }
   .game__art, .game--flip .game__art { box-shadow: 8px 8px 0 var(--c); margin-right: 8px; }
   .slide--studio { flex-direction: column-reverse; align-items: stretch; }
