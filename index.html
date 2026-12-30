@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Good Men Games — Independent Game Studio</title>
+  <meta name="description" content="The Good Men Games is an independent studio making many kinds of games across genres and art styles: Consume The Moon, Up To No Good and Unstable Table.">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://thegoodmengames.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thegoodmengames.com/">
+  <meta property="og:title" content="The Good Men Games">
+  <meta property="og:description" content="An independent studio making many kinds of games across genres and art styles.">
+  <!-- Add a 1200x630 image at /og.png, then uncomment:
+  <meta property="og:image" content="https://thegoodmengames.com/og.png">
+  <meta name="twitter:card" content="summary_large_image"> -->
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Cpath d='M32 10 52 22v20L32 54 12 42V22z' fill='%2333ccff'/%3E%3Cpath d='M32 10 52 22 32 32z' fill='%237be0ff'/%3E%3Cpath d='M32 32 52 22v20L32 54z' fill='%231a9fd1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="banner" href="#top" aria-label="The Good Men Games, home">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 6 54 19v26L32 58 10 45V19z" fill="#fff"/>
+          <path d="M32 6 54 19 32 32z" fill="#cfcfcf"/>
+          <path d="M32 32 54 19v26L32 58z" fill="#8c8c8c"/>
+        </svg>
+        <span class="banner__name">The Good Men</span>
+        <span class="banner__sub">Games</span>
+        <span class="banner__tag">Indie game studio</span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#games">Games</a>
+        <a href="#press">Press</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO STAGE ============
+         Slide 1 is written here. main.js adds one slide per game below,
+         built from the game blocks, so you only edit games in one place. -->
+    <section class="stage" aria-roledescription="carousel" aria-label="Featured">
+      <div class="stage__track">
+        <div class="slide slide--studio">
+          <div class="slide__copy">
+            <h1>
+              <span class="slab slab--dark">The Good Men</span>
+              <span class="slab slab--light">Games</span>
+            </h1>
+            <p class="slide__lede">An indie studio making all kinds of games, in all kinds of styles.</p>
+            <div class="pair">
+              <a class="btn" href="#games">The games</a>
+              <a class="btn" href="#contact">Contact</a>
+            </div>
+          </div>
+          <div class="slide__art" aria-hidden="true">
+            <svg viewBox="0 0 480 400" role="img">
+            <!-- stars -->
+            <g fill="#eef3ff">
+              <circle cx="40" cy="60" r="2"/><circle cx="110" cy="28" r="1.5"/><circle cx="420" cy="52" r="2"/>
+              <circle cx="455" cy="170" r="1.5"/><circle cx="30" cy="230" r="1.5"/><circle cx="380" cy="330" r="2"/>
+              <circle cx="90" cy="350" r="1.5"/><circle cx="300" cy="24" r="1.5"/>
+            </g>
+            <!-- orbit -->
+            <ellipse cx="240" cy="205" rx="215" ry="62" fill="none" stroke="#263252" stroke-width="2" stroke-dasharray="4 10" transform="rotate(-14 240 205)"/>
+            <!-- low-poly moon -->
+            <g class="float">
+              <polygon points="240,70 330,110 240,200" fill="#ffe27a"/>
+              <polygon points="240,70 150,110 240,200" fill="#ffd23f"/>
+              <polygon points="330,110 372,200 240,200" fill="#f7c331"/>
+              <polygon points="150,110 108,200 240,200" fill="#f0b92a"/>
+              <polygon points="372,200 330,290 240,200" fill="#e3a61f"/>
+              <polygon points="108,200 150,290 240,200" fill="#d99a1b"/>
+              <polygon points="330,290 240,330 240,200" fill="#c98a16"/>
+              <polygon points="150,290 240,330 240,200" fill="#b97c12"/>
+              <!-- craters -->
+              <polygon points="196,140 214,134 224,150 208,162 192,154" fill="#b97c12" opacity=".55"/>
+              <polygon points="282,222 304,218 312,238 294,250 278,240" fill="#8f5f0c" opacity=".5"/>
+              <polygon points="170,226 184,222 190,236 178,244 166,238" fill="#8f5f0c" opacity=".45"/>
+            </g>
+            <!-- ship -->
+            <g class="drift">
+              <polygon points="392,118 430,132 392,146 400,132" fill="#33ccff"/>
+              <polygon points="392,118 400,132 380,132" fill="#7be0ff"/>
+              <polygon points="392,146 400,132 380,132" fill="#1a9fd1"/>
+              <polygon points="378,128 362,132 378,136" fill="#ff5c7a"/>
+            </g>
+            <!-- small planet -->
+            <g>
+              <polygon points="70,280 96,292 70,318" fill="#6ee7a8"/>
+              <polygon points="70,280 44,292 70,318" fill="#3fcf8e"/>
+              <polygon points="96,292 88,322 70,318" fill="#2aa871"/>
+              <polygon points="44,292 52,322 70,318" fill="#1f8f5e"/>
+            </g>
+          </svg>
+          </div>
+        </div>
+      </div>
+      <button class="stage__arrow stage__arrow--prev" type="button" aria-label="Previous slide">&#8592;</button>
+      <button class="stage__arrow stage__arrow--next" type="button" aria-label="Next slide">&#8594;</button>
+      <div class="stage__dots" role="tablist" aria-label="Slides"></div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="section section--torn statement">
+      <div class="wrap">
+        <h2 class="slabs">
+          <span class="slab slab--dark">Many kinds of games</span>
+          <span class="slab slab--light">One studio</span>
+        </h2>
+        <p class="statement__text">We don't stick to one lane. Different genres, different art styles and different ways to play: every game gets the look and feel it needs.</p>
+      </div>
+    </section>
+
+    <!-- ============ GAMES ============
+         HOW TO EDIT A GAME
+         - Real artwork: replace the <svg> inside .game__art with
+             <img src="img/your-key-art.jpg" alt="">   (16:9 works best)
+         - Live store link: replace
+             <span class="chip chip--soon">Steam · soon</span>
+           with
+             <a class="chip" href="https://store.steampowered.com/app/XXXXXX" target="_blank" rel="noopener">Steam</a>
+         - data-kicker is the one-liner shown on that game's hero slide.
+         - data-slide (optional) is a wide image for that hero slide; without it the slide reuses the art.
+         - A clip: <a class="shot shot--video" href="clip.mp4" data-video><img src="thumb.jpg" alt="..."></a> as the first item in .shots.
+         - Screenshots: add <a class="shot" href="big.jpg"><img src="thumb.jpg" alt="..."></a> inside a <div class="shots">. -->
+    <section class="section section--torn section--black" id="games">
+      <div class="wrap">
+        <h2 class="ghost" aria-hidden="true">Games</h2>
+        <h2 class="title"><span class="slab slab--light">The games</span></h2>
+
+        <article class="game reveal" id="consume-the-moon" style="--c:#ffd23f" data-kicker="Stylized co-op / solo mining" data-slide="img/consume-the-moon/four-players.jpg">
+          <div class="game__art">
+            <img src="img/consume-the-moon/capsule.jpg" width="920" height="430" alt="Consume The Moon key art: a cartoon moon with a bite taken out of it">
+          </div>
+          <div class="game__body">
+            <p class="game__num">01</p>
+            <h3>Consume The Moon</h3>
+            <p class="game__kicker">Stylized co-op / solo mining</p>
+            <p class="game__desc">The moon is cheese. Carve it down to the core, solo or in co-op, and fire every last kilo back to Earth.</p>
+            <ul class="tags"><li>1-4 players</li><li>Mining</li><li>PC</li></ul>
+            <p class="label">Available on</p>
+            <div class="chips">
+              <span class="chip chip--soon">Steam · soon</span>
+              <span class="chip chip--soon">itch.io · soon</span>
+            </div>
+            <div class="pair">
+              <a class="btn" href="#press">Press</a>
+              <a class="btn" href="mailto:contact@thegoodmengames.com?subject=Consume%20The%20Moon">Ask about it</a>
+            </div>
+          </div>
+          <div class="shots" aria-label="Consume The Moon screenshots">
+            <a class="shot shot--video" href="img/consume-the-moon/gameplay.mp4" data-video><img src="img/consume-the-moon/gameplay-thumb.jpg" width="640" height="360" loading="lazy" alt="Play the gameplay clip: digging with friends, then firing the cannon"></a>
+            <a class="shot" href="img/consume-the-moon/four-players.jpg"><img src="img/consume-the-moon/four-players-thumb.jpg" width="640" height="360" loading="lazy" alt="Four players digging at one site"></a>
+            <a class="shot" href="img/consume-the-moon/chainsaw.jpg"><img src="img/consume-the-moon/chainsaw-thumb.jpg" width="640" height="360" loading="lazy" alt="An astronaut cutting cheese with a chainsaw"></a>
+            <a class="shot" href="img/consume-the-moon/rover-fleet.jpg"><img src="img/consume-the-moon/rover-fleet-thumb.jpg" width="640" height="360" loading="lazy" alt="A mining rover at work"></a>
+            <a class="shot" href="img/consume-the-moon/casino-ship.jpg"><img src="img/consume-the-moon/casino-ship-thumb.jpg" width="640" height="360" loading="lazy" alt="The casino ship hovering over the moon"></a>
+            <a class="shot" href="img/consume-the-moon/tunnel.jpg"><img src="img/consume-the-moon/tunnel-thumb.jpg" width="640" height="360" loading="lazy" alt="Inside a tunnel dug into the moon"></a>
+            <a class="shot" href="img/consume-the-moon/asteroid-shower.jpg"><img src="img/consume-the-moon/asteroid-shower-thumb.jpg" width="640" height="360" loading="lazy" alt="An asteroid shower hitting the surface"></a>
+          </div>
+        </article>
+        <article class="game reveal game--flip" id="up-to-no-good" style="--c:#ff5c7a" data-kicker="Christmas multiplayer stealth-action">
+          <div class="game__art">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="320" height="180" fill="#131a33"/>
+                <g fill="#eef3ff"><circle cx="40" cy="30" r="1.6"/><circle cx="120" cy="18" r="1.4"/><circle cx="250" cy="34" r="1.6"/><circle cx="295" cy="70" r="1.3"/><circle cx="190" cy="50" r="1.3"/></g>
+                <polygon points="0,150 90,128 200,146 320,124 320,180 0,180" fill="#e9f1ff"/>
+                <polygon points="0,162 120,150 240,164 320,150 320,180 0,180" fill="#c9d6f2"/>
+                <polygon points="58,58 84,104 32,104" fill="#3fcf8e"/><polygon points="58,84 92,136 24,136" fill="#2aa871"/><rect x="53" y="136" width="10" height="12" fill="#7a4a1e"/>
+                <polygon points="268,70 290,108 246,108" fill="#3fcf8e"/><polygon points="268,92 296,134 240,134" fill="#2aa871"/><rect x="263" y="134" width="10" height="12" fill="#7a4a1e"/>
+                <rect x="132" y="104" width="56" height="44" fill="#ff5c7a"/><polygon points="188,104 200,96 200,140 188,148" fill="#d63f5d"/><polygon points="132,104 144,96 200,96 188,104" fill="#ff8aa0"/>
+                <rect x="155" y="104" width="10" height="44" fill="#ffd23f"/><polygon points="160,96 146,82 158,84" fill="#ffd23f"/><polygon points="160,96 176,82 164,84" fill="#f0b92a"/>
+              </svg>
+          </div>
+          <div class="game__body">
+            <p class="game__num">02</p>
+            <h3>Up To No Good</h3>
+            <p class="game__kicker">Christmas multiplayer stealth-action</p>
+            <p class="game__desc">Santa Elves against Krampus Elves, from 1v1 up to 4v4. Sneak, sabotage and settle Christmas the hard way.</p>
+            <ul class="tags"><li>Multiplayer</li><li>Stealth-action</li><li>PC</li></ul>
+            <p class="label">Available on</p>
+            <div class="chips">
+              <span class="chip chip--soon">Steam · soon</span>
+              <span class="chip chip--soon">itch.io · soon</span>
+            </div>
+            <div class="pair">
+              <a class="btn" href="#press">Press</a>
+              <a class="btn" href="mailto:contact@thegoodmengames.com?subject=Up%20To%20No%20Good">Ask about it</a>
+            </div>
+          </div>
+        </article>
+        <article class="game reveal" id="unstable-table" style="--c:#ff9f43" data-kicker="Comedic low-poly fast-food chaos">
+          <div class="game__art">
+            <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="320" height="180" fill="#1d1426"/>
+                <polygon points="0,150 320,150 320,180 0,180" fill="#2a1d36"/>
+                <g transform="rotate(-7 160 110)">
+                  <polygon points="70,140 250,140 236,154 84,154" fill="#c9d6f2"/>
+                  <polygon points="118,58 132,42 188,42 202,58" fill="#ffb459"/><polygon points="132,42 160,34 188,42" fill="#ffc980"/>
+                  <polygon points="110,58 210,58 204,68 116,68" fill="#3fcf8e"/>
+                  <polygon points="114,68 206,68 206,82 114,82" fill="#8a4b2a"/>
+                  <polygon points="108,82 212,82 200,92 120,92" fill="#ffd23f"/>
+                  <polygon points="114,92 206,92 206,104 114,104" fill="#8a4b2a"/>
+                  <polygon points="110,104 210,104 204,112 116,112" fill="#ff5c7a"/>
+                  <polygon points="116,112 204,112 196,138 124,138" fill="#ff9f43"/>
+                  <polygon points="222,96 244,96 240,138 226,138" fill="#ff5c7a"/><rect x="226" y="80" width="3" height="18" fill="#ffd23f"/><rect x="232" y="76" width="3" height="22" fill="#ffe27a"/><rect x="238" y="82" width="3" height="16" fill="#ffd23f"/>
+                </g>
+                <g stroke="#eef3ff" stroke-width="2" stroke-linecap="round" opacity=".5"><path d="M60 96q-10 10 0 20" fill="none"/><path d="M266 70q10 10 0 20" fill="none"/></g>
+              </svg>
+          </div>
+          <div class="game__body">
+            <p class="game__num">03</p>
+            <h3>Unstable Table</h3>
+            <p class="game__kicker">Comedic low-poly fast-food chaos</p>
+            <p class="game__desc">Take the orders, build the trays and get them out before it all falls over.</p>
+            <ul class="tags"><li>Co-op</li><li>Comedy</li><li>PC</li></ul>
+            <p class="label">Available on</p>
+            <div class="chips">
+              <span class="chip chip--soon">Steam · soon</span>
+              <span class="chip chip--soon">itch.io · soon</span>
+            </div>
+            <div class="pair">
+              <a class="btn" href="#press">Press</a>
+              <a class="btn" href="mailto:contact@thegoodmengames.com?subject=Unstable%20Table">Ask about it</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PRESS ============ -->
+    <section class="section section--torn" id="press">
+      <div class="wrap press">
+        <div>
+          <h2 class="title"><span class="slab slab--light">Press &amp; partners</span></h2>
+          <p class="body-text">Our games are sold on their store pages, and buying them is the best way to play and to support the studio.</p>
+          <p class="body-text">Want to collaborate, cover one of our games or talk business? Message us and tell us what you have in mind. For press and partners we can share logos, key art and screenshots.</p>
+          <div class="pair">
+            <a class="btn" href="mailto:contact@thegoodmengames.com?subject=Press%20or%20collaboration">Message us</a>
+            <a class="btn" href="#games">See the games</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Fact sheet</h3>
+          <dl class="facts">
+            <div><dt>Studio</dt><dd>The Good Men Games</dd></div>
+            <div><dt>Website</dt><dd>thegoodmengames.com</dd></div>
+            <div><dt>Platforms</dt><dd>PC</dd></div>
+            <div><dt>Press contact</dt><dd><a href="mailto:contact@thegoodmengames.com">contact@thegoodmengames.com</a></dd></div>
+          </dl>
+          <p class="label">Find us</p>
+          <div class="chips">
+            <!-- Swap each span for a link when the page exists, e.g.
+                 <a class="chip" href="https://store.steampowered.com/developer/YOURPAGE" target="_blank" rel="noopener">Steam</a> -->
+            <span class="chip chip--soon">Steam developer page · soon</span>
+            <span class="chip chip--soon">itch.io page · soon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--torn section--black contact" id="contact">
+      <div class="wrap">
+        <h2 class="slabs">
+          <span class="slab slab--dark">Business inquiries</span>
+          <span class="slab slab--light">Let's talk</span>
+        </h2>
+        <p class="body-text">Publishing, partnerships, collaborations and press all go to one inbox.</p>
+        <div class="pair">
+          <a class="btn btn--solid" href="mailto:contact@thegoodmengames.com">contact@thegoodmengames.com</a>
+          <button class="btn" type="button" data-copy="contact@thegoodmengames.com">Copy address</button>
+        </div>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer section--torn">
+    <p class="footer__ghost" aria-hidden="true">Good Men</p>
+    <div class="wrap footer__inner">
+      <span class="footer__name">The Good Men Games<small>&copy; <span data-year>2026</span> All rights reserved.</small></span>
+      <nav aria-label="Footer">
+        <a href="#games">Games</a>
+        <a href="#press">Press</a>
+        <a href="mailto:contact@thegoodmengames.com">Contact us</a>
+        <a href="#top">Top</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
