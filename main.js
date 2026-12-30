@@ -124,6 +124,26 @@
     }, { passive: true });
 
     go(0);
+
+    // Auto-advance every 5 seconds and loop; pauses while hovered, focused or in a background tab
+    var AUTO_MS = 5000;
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var timer = null;
+    var held = false;
+    function stopAuto() { if (timer) { clearInterval(timer); timer = null; } }
+    function startAuto() {
+      stopAuto();
+      if (reduceMotion || held || document.hidden || slides.length < 2) return;
+      timer = setInterval(function () { go(current + 1); }, AUTO_MS);
+    }
+    stage.addEventListener("mouseenter", function () { held = true; stopAuto(); });
+    stage.addEventListener("mouseleave", function () { held = false; startAuto(); });
+    stage.addEventListener("focusin", function () { held = true; stopAuto(); });
+    stage.addEventListener("focusout", function () { held = false; startAuto(); });
+    stage.addEventListener("click", startAuto);
+    stage.addEventListener("touchend", startAuto, { passive: true });
+    document.addEventListener("visibilitychange", startAuto);
+    startAuto();
   }
 
   // Looping videos: give controls instead of autoplay when motion is reduced
